@@ -393,12 +393,6 @@
       "VRC_Username": "LukeTheADKWolf"
     },
     {
-      "departments": [{ "ID": 0, "Name": "Sporting Goods" }],
-      "RegistryTimeStamp": 1695074635163,
-      "ShiftCount": 69420,
-      "VRC_Username": "Vegas_VRC"
-    },
-    {
       "departments": [{ "ID": 0, "Name": "Electronics" }],
       "RegistryTimeStamp": 1722638830853,
       "ShiftCount": 69420,
@@ -1079,12 +1073,6 @@
       "ShiftCount": 69420,
       "RegistryTimeStamp": 1764630561561,
       "departments": [{ "Name": "Harmacy", "ID": 0 }]
-    },
-    {
-      "VRC_Username": "ִAbel°SonOfAdam",
-      "ShiftCount": 69420,
-      "RegistryTimeStamp": 1764630561566,
-      "departments": [{ "Name": "Portrait Studio", "ID": 0 }]
     },
     {
       "VRC_Username": "reallylilith",
