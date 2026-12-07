@@ -456,13 +456,6 @@
       "VRC_Username": "LukeTheADKWolf"
     },
     {
-      "Departments": [{ "Name": "Sporting Goods" }],
-      "Dev": false,
-      "FunnyCallboxes": false,
-      "RegistryTimeStamp": 1695074635163,
-      "VRC_Username": "Vegas_VRC"
-    },
-    {
       "Departments": [{ "Name": "Electronics" }],
       "Dev": false,
       "FunnyCallboxes": false,
@@ -1268,13 +1261,6 @@
         { "Name": "TRAINER" },
         { "Name": "Harmacy" }
       ]
-    },
-    {
-      "VRC_Username": "ִAbel°SonOfAdam",
-      "RegistryTimeStamp": 1764630561566,
-      "Dev": false,
-      "FunnyCallboxes": false,
-      "Departments": [{ "Name": "Portrait Studio" }]
     },
     {
       "VRC_Username": "reallylilith",
