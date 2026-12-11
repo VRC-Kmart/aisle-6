@@ -142,12 +142,6 @@
       "VRC_Username": "CucumberWator"
     },
     {
-      "departments": [{ "ID": 0, "Name": "KCafe" }],
-      "RegistryTimeStamp": 1718060054721,
-      "ShiftCount": 69420,
-      "VRC_Username": "ThatSystemWho"
-    },
-    {
       "departments": [
         { "ID": 0, "Name": "MANAGEMENT" },
         { "ID": 0, "Name": "Public Relations" },
@@ -1804,7 +1798,22 @@
       "VRC_Username": "socalledleo",
       "ShiftCount": 69420,
       "RegistryTimeStamp": 1795571336768,
-      "departments": [{ "Name": "DEVELOPER", "ID": 0 },{ "Name": "Electronics", "ID": 0 }]
+      "departments": [
+        { "Name": "DEVELOPER", "ID": 0 },
+        { "Name": "Electronics", "ID": 0 }
+      ]
+    },
+    {
+      "VRC_Username": "SamLikesHam",
+      "ShiftCount": 69420,
+      "RegistryTimeStamp": 1797005808298,
+      "departments": [{ "Name": "Customer Service", "ID": 0 }]
+    },
+    {
+      "VRC_Username": "JamSamwich",
+      "ShiftCount": 69420,
+      "RegistryTimeStamp": 1797005808300,
+      "departments": [{ "Name": "Electronics", "ID": 0 }]
     }
   ],
   "footer": {

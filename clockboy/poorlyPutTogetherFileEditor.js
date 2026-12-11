@@ -7,11 +7,8 @@ let numEdited = 0;
 const { Utils } = require("./utils.js");
 
 logInfo();
-addAssociate("hiiampikachuu", "Electronics");
-addAssociate("Foran", "Portrait Studio", 1694275860000);
-addDepartment("Foran", "DEVELOPER");
-addDepartment("Foran", "stupid fucking ice fairy");
-addAssociate("socalledleo", "Portrait Studio");
+addAssociate("SamLikesHam", "Customer Service");
+addAssociate("JamSamwich", "Electronics");
 
 
 

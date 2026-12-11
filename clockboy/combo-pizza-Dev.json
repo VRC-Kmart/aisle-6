@@ -177,13 +177,6 @@
       "VRC_Username": "CucumberWator"
     },
     {
-      "Departments": [{ "Name": "KCafe" }],
-      "Dev": false,
-      "FunnyCallboxes": false,
-      "RegistryTimeStamp": 1718060054721,
-      "VRC_Username": "ThatSystemWho"
-    },
-    {
       "Departments": [
         { "Name": "HUMAN RESOURCES" },
         { "Name": "MANAGEMENT" },
@@ -2052,7 +2045,21 @@
       "RegistryTimeStamp": 1795571336768,
       "Dev": false,
       "FunnyCallboxes": false,
-      "Departments": [{ "Name": "DEVELOPER" },{ "Name": "Electronics" }]
+      "Departments": [{ "Name": "DEVELOPER" }, { "Name": "Electronics" }]
+    },
+    {
+      "VRC_Username": "SamLikesHam",
+      "RegistryTimeStamp": 1797005808298,
+      "Dev": false,
+      "FunnyCallboxes": false,
+      "Departments": [{ "Name": "Customer Service" }]
+    },
+    {
+      "VRC_Username": "JamSamwich",
+      "RegistryTimeStamp": 1797005808300,
+      "Dev": false,
+      "FunnyCallboxes": false,
+      "Departments": [{ "Name": "Electronics" }]
     }
   ],
   "header": {
