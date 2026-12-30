@@ -446,7 +446,7 @@
       "Dev": false,
       "FunnyCallboxes": false,
       "RegistryTimeStamp": 1700110398070,
-      "VRC_Username": "LukeTheADKWolf"
+      "VRC_Username": "LukeADK"
     },
     {
       "Departments": [{ "Name": "Electronics" }],
@@ -1030,7 +1030,7 @@
       ]
     },
     {
-      "VRC_Username": "ScarletFortune",
+      "VRC_Username": "transonicVulpes",
       "RegistryTimeStamp": 1756787524545,
       "Dev": false,
       "FunnyCallboxes": false,
@@ -1170,7 +1170,7 @@
       "RegistryTimeStamp": 1761267528636,
       "Dev": false,
       "FunnyCallboxes": false,
-      "Departments": [{ "Name": "SECURITY" }]
+      "Departments": [{ "Name": "MANAGEMENT" },{ "Name": "SECURITY" }]
     },
     {
       "VRC_Username": "N-e-kolita",
@@ -1910,7 +1910,7 @@
       "Departments": [{ "Name": "DEVELOPER" }]
     },
     {
-      "VRC_Username": "REDACTEDSPIRITZ",
+      "VRC_Username": "False The God",
       "RegistryTimeStamp": 1791589341685,
       "Dev": false,
       "FunnyCallboxes": false,
